@@ -14,7 +14,7 @@ The goal of this project is to design a **user-friendly route planning interface
 - Plan trips efficiently
 - Interact with a visually appealing navigation UI
 
-The design emphasizes **simplicity, usability, and modern UI principles** to improve user interaction and accessibility.
+The design emphasizes **simplicity, usability, and modern UI principles**.
 
 ---
 
@@ -33,57 +33,45 @@ The design emphasizes **simplicity, usability, and modern UI principles** to imp
 - UI/UX Design Principles  
 - Wireframing & Prototyping  
 - Interface Design Concepts  
-- GitHub for project documentation  
+- GitHub Documentation  
 
 ---
 
 # 📷 Interface Preview
 
-## 🗺 Route Planning Screen
+<table align="center">
+<tr>
+<td align="center">
+<img src="https://raw.githubusercontent.com/Namee2518/Route_planning_UI_UX_4-2-/main/1.jpg" width="300"><br>
+<b>Route Planning Screen</b>
+</td>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Namee2518/Route_planning_UI_UX_4-2-/main/1.jpg" width="480">
-</p>
+<td align="center">
+<img src="https://raw.githubusercontent.com/Namee2518/Route_planning_UI_UX_4-2-/main/2.jpg" width="300"><br>
+<b>Destination Selection</b>
+</td>
+</tr>
 
-Main route planning interface where users can enter the starting point and destination.
+<tr>
+<td align="center">
+<img src="https://raw.githubusercontent.com/Namee2518/Route_planning_UI_UX_4-2-/main/3.jpg" width="300"><br>
+<b>Route Visualization</b>
+</td>
 
----
-
-## 📍 Destination Selection
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Namee2518/Route_planning_UI_UX_4-2-/main/2.jpg" width="480">
-</p>
-
-Users can easily select and confirm their destination through a simple interface.
-
----
-
-## 🧭 Route Visualization
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Namee2518/Route_planning_UI_UX_4-2-/main/3.jpg" width="480">
-</p>
-
-The route is visually displayed to help users understand the navigation path.
-
----
-
-## 🚀 Final Navigation View
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Namee2518/Route_planning_UI_UX_4-2-/main/4.jpg" width="480">
-</p>
-
-Final preview of the route before starting the journey.
+<td align="center">
+<img src="https://raw.githubusercontent.com/Namee2518/Route_planning_UI_UX_4-2-/main/4.jpg" width="300"><br>
+<b>Navigation Preview</b>
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🌟 Project Highlights
 
-- Designed using **user-centered UI/UX principles**
-- Focus on **clean and simple navigation**
-- Demonstrates **modern route planning interface**
+- Designed with **user-centered UI/UX principles**
+- Focus on **simple and intuitive navigation**
+- Demonstrates **modern route planning interface design**
 - Improves **usability and visual clarity**
 
 ---
